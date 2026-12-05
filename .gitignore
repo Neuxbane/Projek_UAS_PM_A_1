@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+saved_model/*/training_state.pt
+.venv/
+venv/
+.DS_Store
+
+*.h5
+saved_model/
