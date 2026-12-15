@@ -1,0 +1,3 @@
+Repository GitHub (Projek UAS PM_A_1): https://github.com/Neuxbane/victorian-falcon-chatbot
+Link Dataset: https://www.kaggle.com/datasets/robinsimon1978/victorian-roleplay-dialogue-dataset?select=victorian_rp_dataset_CLEAN.jsonl
+Link Streamlit Cloud: <PASTE_STREAMLIT_CLOUD_URL>
