@@ -5,7 +5,9 @@
 ## Group Members
 - **Banu Chrisnadi Yohanes** — `240712834`
 - **Dimas Radhitya Putra** — `240712842`
+- **Bobby Giordano** — `240712851`
 - **Vincensius Bijann Gaudi Setiawan** — `240712929`
+- **Tan Gabriel Sava G.** — `240713031`
 
 ---
 
